@@ -1,0 +1,20 @@
+{
+  "name": "my-team-vue-pack",
+  "displayName": "My Team Vue Pack",
+  "description": "Essential Vue.js extensions for our team.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "Vue.volar",
+    "sdras.vue-vscode-snippets",
+    "vitest.explorer"
+  ],
+  "scripts": {
+    "package": "vsce package"
+  }
+}

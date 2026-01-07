@@ -1,0 +1,36 @@
+{
+  "name": "basic-fontend-extension-pack",
+  "displayName": "My Team Extension Pack",
+  "description": "A collection of essential VS Code extensions for our team.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "lokalise.i18n-ally",
+    "Gruntfuggly.todo-tree",
+    "streetsidesoftware.code-spell-checker",
+    "oouo-diogo-perdigao.docthis",
+    "pranaygp.vscode-css-peek",
+    "esbenp.prettier-vscode",
+    "stylelint.vscode-stylelint",
+    "dbaeumer.vscode-eslint",
+    "pflannery.vscode-versionlens",
+    "Gruntfuggly.todo-tree",
+    "typed-ember.glint-vscode",
+    "christian-kohler.path-intellisense",
+    "PKief.material-icon-theme",
+    "aaron-bond.better-comments",
+    "wayou.vscode-todo-highlight",
+    "nhoizey.gremlins",
+    "formulahendry.auto-complete-tag",
+    "doggy8088.git-extension-pack",
+    "mikestead.dotenv"
+  ],
+  "scripts": {
+    "package": "vsce package"
+  }
+}
